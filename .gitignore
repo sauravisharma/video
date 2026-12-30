@@ -1,0 +1,27 @@
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Vector database
+vector_db/
+
+# Downloaded audio
+downloads/
+*.wav
+*.mp3
+
+# IDE
+.idea/
+.vscode/
+
+# System files
+.DS_Store

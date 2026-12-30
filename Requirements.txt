@@ -1,0 +1,30 @@
+# ===== UI =====
+streamlit>=1.40.0
+
+# ===== LangChain (LCEL) + Gemini =====
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-google-genai>=2.0.0
+
+# ===== RAG: ChromaDB + HuggingFace embeddings =====
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+torch>=2.2.0
+
+# ===== Speech transcription (local Whisper) =====
+# Requires FFmpeg installed on the system (see install instructions)
+openai-whisper
+numpy
+
+# ===== Audio input =====
+yt-dlp>=2024.8.6
+
+# ===== Export (PDF / TXT) =====
+fpdf2>=2.7.9
+
+# ===== Utilities =====
+python-dotenv>=1.0.0
